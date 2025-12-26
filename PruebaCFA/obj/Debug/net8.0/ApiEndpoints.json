@@ -1,0 +1,244 @@
+[
+  {
+    "ContainingType": "PruebaCFA.Controllers.AccesoController",
+    "Method": "Login",
+    "RelativePath": "api/Acceso/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "objeto",
+        "Type": "PruebaCFA.Models.DTOs.LoginDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.AccesoController",
+    "Method": "Registrarse",
+    "RelativePath": "api/Acceso/Registrarse",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "objeto",
+        "Type": "PruebaCFA.Models.DTOs.UsuarioDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "ActulizarCliente",
+    "RelativePath": "api/Cliente/ActualizarCliente/{NumeroDocumento}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "NumeroDocumento",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "objeto",
+        "Type": "PruebaCFA.Models.DTOs.ListaClienteDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "ActualizarDireccion",
+    "RelativePath": "api/Cliente/ActualizarDireccion/{NumeroDocumento}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "NumeroDocumento",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "objeto",
+        "Type": "PruebaCFA.Models.DTOs.ListaDireccionDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "ActualizarTelefono",
+    "RelativePath": "api/Cliente/ActualizarTelefono/{NumeroDocumento}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "NumeroDocumento",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "objeto",
+        "Type": "PruebaCFA.Models.DTOs.ListaTelefonosDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "ClientesConMasDeUnaDireccion",
+    "RelativePath": "api/Cliente/ClientesConMasDeUnaDireccion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "ClientesConMasDeUnTelefono",
+    "RelativePath": "api/Cliente/ClientesConMasDeUnTelefono",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "ConsultarClientePorNombre",
+    "RelativePath": "api/Cliente/ConsultarClientePorNombre/{nombre}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "ConsultarClientesPorDocumento",
+    "RelativePath": "api/Cliente/ConsultarClientesPorDocumento/{numeroDocumento}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numeroDocumento",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "ConsultarClientesPorFecha",
+    "RelativePath": "api/Cliente/ConsultarClientesPorFecha/{fechaInicial}/{fechaFinal}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fechaInicial",
+        "Type": "System.DateTime",
+        "IsRequired": true
+      },
+      {
+        "Name": "fechaFinal",
+        "Type": "System.DateTime",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "EliminarCliente",
+    "RelativePath": "api/Cliente/EliminarCliente/{NumeroDocumento}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "NumeroDocumento",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "EliminarDirecciones",
+    "RelativePath": "api/Cliente/EliminarDirecciones/{NumeroDocumento}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "NumeroDocumento",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "objeto",
+        "Type": "PruebaCFA.Models.DTOs.ListaDireccionDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "EliminarTelefono",
+    "RelativePath": "api/Cliente/EliminarTelefono/{NumeroDocumento}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "NumeroDocumento",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "objeto",
+        "Type": "PruebaCFA.Models.DTOs.ListaTelefonosDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PruebaCFA.Controllers.ClienteController",
+    "Method": "InsertarCliente",
+    "RelativePath": "api/Cliente/InsertarCliente",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "objeto",
+        "Type": "PruebaCFA.Models.DTOs.ClienteDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
